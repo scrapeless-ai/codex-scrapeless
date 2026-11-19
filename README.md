@@ -141,6 +141,9 @@ For CLI arguments, run `npm exec -- scrapeless <command> --help`, replacing `<co
 
 ## Learn more
 
+- Companion tutorials on Feishu (document access required)
+  - [Codex Desktop setup guide](https://vei5obrkxv.feishu.cn/wiki/KDVIwrpS8ianrLkiYP9c8w9AnRc)
+  - [Codex CLI setup guide](https://vei5obrkxv.feishu.cn/wiki/QYDtwMaiPiUvdWkGYPzc86n4nbH)
 - [MCP tools by product](https://docs.scrapeless.com/en/docs/developer-tools/scrapeless-mcp/tools-by-product/?utm_source=github&utm_medium=referral&utm_campaign=codex-scrapeless&utm_content=repository-readme)
 - [Scrapeless CLI reference](https://docs.scrapeless.com/en/docs/developer-tools/cli/?utm_source=github&utm_medium=referral&utm_campaign=codex-scrapeless&utm_content=repository-readme)
 
