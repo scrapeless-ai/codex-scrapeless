@@ -15,16 +15,18 @@ Read a webpage in Codex Desktop with Scrapeless MCP, or save its Markdown to a f
   <a href="https://www.linkedin.com/company/scrapeless/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=codex-scrapeless&amp;utm_content=repository-readme"><img src="assets/linkedin.png" alt="Scrapeless on LinkedIn" width="190" height="28" /></a>
 </p>
 
-| Start here | Connection | First result |
-| --- | --- | --- |
-| [Codex Desktop](#desktop) | MCP over hosted Streamable HTTP | A tool response with text from the requested URL |
-| [Codex CLI](#terminal) | Project-local Scrapeless CLI | A Markdown file you can inspect and reuse |
+[Desktop](#desktop) · [Terminal](#terminal) · [Troubleshooting](#troubleshooting)
 
-Sign in to your Codex client. In the [Scrapeless dashboard](https://app.scrapeless.com/?utm_source=github&utm_medium=referral&utm_campaign=codex-scrapeless&utm_content=repository-readme), open **Settings → API Key Management** and copy or create a key for an account with Web Unlocker access and credits. Keep the key in a private file outside this checkout.
+| Client | Choose a setup method | First result |
+| --- | --- | --- |
+| Codex Desktop (MCP over hosted Streamable HTTP) | [Setup prompt](guides/setup-prompts.md#desktop) or [manual configuration](#desktop) | Page text in chat |
+| Codex CLI | [Setup prompt for the global CLI](guides/setup-prompts.md#terminal) or [manual project-local installation](#terminal) | A Markdown file in your working directory |
+
+Sign in to your Codex client. In the [Scrapeless dashboard](https://app.scrapeless.com/?utm_source=github&utm_medium=referral&utm_campaign=codex-scrapeless&utm_content=repository-readme), open **Settings → API Key Management** and copy or create a key for an account with Web Unlocker access and credits. For the setup prompts or CLI environment steps, save only the key in a private file named `scrapeless-key.txt` in your home directory.
 
 ## Desktop
 
-Install the desktop app using the [OpenAI desktop setup guide](https://learn.chatgpt.com/docs/app), sign in, and start a local Codex chat. Choose the [guided setup prompt](guides/setup-prompts.md#desktop) or configure the server manually:
+Install the desktop app using the [OpenAI desktop setup guide](https://learn.chatgpt.com/docs/app), sign in, and start a local Codex chat. To configure MCP manually:
 
 1. Open the active user configuration in a text editor. The default is `~/.codex/config.toml` on macOS or Linux and `%USERPROFILE%\.codex\config.toml` on Windows. If you set `CODEX_HOME`, use the `config.toml` there. Create the file if needed.
 2. Merge the Scrapeless entry from [the example](examples/codex-config.example.toml) into your private configuration. Replace `YOUR_SCRAPELESS_API_KEY` there and preserve your other settings.
@@ -62,7 +64,9 @@ The example pins Scrapeless CLI 0.1.1. It runs from this checkout through npm. T
 
 ### Authenticate the CLI
 
-Save the key as `scrapeless-key.txt` in your home directory. In the terminal you will use to start Codex CLI, choose the block for your shell. If you already configured the Scrapeless CLI, you can start with `npm run auth-status`.
+The CLI checks credentials in this order: the saved CLI key, `SCRAPELESS_API_TOKEN`, then `SCRAPELESS_API_KEY`. Run `npm exec -- scrapeless config path` to locate the active configuration.
+
+To use your saved key, run `npm run auth-status`. To use `scrapeless-key.txt` from your home directory, make sure there is no saved CLI key and `SCRAPELESS_API_TOKEN` is unset. Use the block for your shell in the terminal where you will start Codex CLI.
 
 **macOS or Linux (Bash/Zsh)**
 
@@ -78,7 +82,7 @@ $env:SCRAPELESS_API_KEY = (Get-Content -Raw -LiteralPath (Join-Path $HOME 'scrap
 npm run auth-status
 ```
 
-Look for `Account status: active`. Start `codex` from that same terminal and folder so it inherits the key. For a client-assisted global installation, use the alternative [terminal setup prompt](guides/setup-prompts.md#terminal).
+`Account status: active` confirms the account associated with the effective credential is active. Start `codex` in this same terminal and directory.
 
 ### Save and inspect a page
 
@@ -89,10 +93,10 @@ Run npm run read-page in this checkout. If the command succeeds, open page.md
 and quote one short heading from the saved page. If it fails, report the error.
 ```
 
-You can also run `npm run read-page` directly. The script invokes:
+To save the Scrapeless homepage from the terminal, run this in the cloned repository:
 
 ```sh
-scrapeless unlock https://www.scrapeless.com/en --type markdown --output page.md
+npm run read-page
 ```
 
 A successful run writes or replaces `page.md` in the checkout. Open it and compare its contents with the client's quote. The recorded Codex CLI run returned “The web infrastructure layer for AI”. The live page can change.
