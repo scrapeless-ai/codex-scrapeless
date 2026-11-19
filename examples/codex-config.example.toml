@@ -1,0 +1,3 @@
+[mcp_servers.scrapeless]
+url = "https://api.scrapeless.com/mcp"
+http_headers = { "x-api-token" = "YOUR_SCRAPELESS_API_KEY" }
