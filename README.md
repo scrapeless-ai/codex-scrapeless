@@ -134,10 +134,6 @@ For CLI arguments, run `npm exec -- scrapeless <command> --help`, replacing `<co
 | The client cannot run the npm script | Start it from the checkout containing `package.json`, run `npm ci`, and confirm `npm run cli-version` works in the same terminal. |
 | The file contains old text after an error | Check that the latest command exited successfully before quoting the file. Select a new output filename when comparing runs. |
 
-## Blog
-
-[Samsung T7 Shield price check with Codex and Scrapeless](blog/samsung-t7-shield/README.md) follows a $200 Google Shopping listing and a $499.99 Amazon listing through to the model number. It includes the saved offers, three screenshots and an offline replay.
-
 ## Related projects
 
 - [Scrapeless CLI](https://github.com/scrapeless-ai/scrapeless-cli?utm_source=github&utm_medium=referral&utm_campaign=codex-scrapeless&utm_content=repository-readme) implements the terminal commands used here.
@@ -150,6 +146,21 @@ For CLI arguments, run `npm exec -- scrapeless <command> --help`, replacing `<co
   - [Codex CLI setup guide](https://vei5obrkxv.feishu.cn/wiki/QYDtwMaiPiUvdWkGYPzc86n4nbH)
 - [MCP tools by product](https://docs.scrapeless.com/en/docs/developer-tools/scrapeless-mcp/tools-by-product/?utm_source=github&utm_medium=referral&utm_campaign=codex-scrapeless&utm_content=repository-readme)
 - [Scrapeless CLI reference](https://docs.scrapeless.com/en/docs/developer-tools/cli/?utm_source=github&utm_medium=referral&utm_campaign=codex-scrapeless&utm_content=repository-readme)
+
+## Blog example: Compare Samsung T7 Shield offers with Codex and Scrapeless
+
+Google Shopping showed a Samsung T7 Shield for $200, and Amazon listed one for $499.99. In the [full walkthrough](blog/samsung-t7-shield/README.md), we used Scrapeless from Codex to check what each offer covered. The $200 drive held 1TB. A $300 Google Shopping offer had the requested 2TB capacity, but the merchant listed it as pre-owned. On Amazon, the product page confirmed the black 2TB model, its $499.99 price and its in-stock status at the time of the check.
+
+Replay the comparison from the repository root with Python 3.9 or later. These commands read the saved results offline and require no API key.
+
+```sh
+cd examples/ssd-prices
+python3 report.py shopping
+python3 report.py amazon
+python3 report.py detail
+```
+
+The [Google Shopping sample](examples/ssd-prices/snapshot/shopping.json) shows the merchant, capacity in the title and condition when supplied. The [Amazon search sample](examples/ssd-prices/snapshot/amazon.json) identifies the $499.99 listing by its Amazon Standard Identification Number (ASIN), `B09VLHR4JC`. The [product detail sample](examples/ssd-prices/snapshot/detail.json) shows the same ASIN alongside the black model number, price and availability.
 
 ## Contact us
 
