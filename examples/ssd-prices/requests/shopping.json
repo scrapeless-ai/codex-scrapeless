@@ -1,0 +1,14 @@
+{
+  "actor": "scraper.google.search",
+  "input": {
+    "q": "Samsung T7 Shield 2TB black",
+    "location": "New York,New York,United States",
+    "gl": "us",
+    "hl": "en",
+    "device": "desktop",
+    "tbm": "shop"
+  },
+  "proxy": {
+    "country": "US"
+  }
+}

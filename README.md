@@ -134,6 +134,10 @@ For CLI arguments, run `npm exec -- scrapeless <command> --help`, replacing `<co
 | The client cannot run the npm script | Start it from the checkout containing `package.json`, run `npm ci`, and confirm `npm run cli-version` works in the same terminal. |
 | The file contains old text after an error | Check that the latest command exited successfully before quoting the file. Select a new output filename when comparing runs. |
 
+## Blog
+
+[Samsung T7 Shield price check with Codex and Scrapeless](blog/samsung-t7-shield/README.md) follows a $200 Google Shopping listing and a $499.99 Amazon listing through to the model number. It includes the saved offers, three screenshots and an offline replay.
+
 ## Related projects
 
 - [Scrapeless CLI](https://github.com/scrapeless-ai/scrapeless-cli?utm_source=github&utm_medium=referral&utm_campaign=codex-scrapeless&utm_content=repository-readme) implements the terminal commands used here.

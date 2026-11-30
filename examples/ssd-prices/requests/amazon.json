@@ -1,0 +1,13 @@
+{
+  "actor": "scraper.amazon",
+  "input": {
+    "type": "keywords",
+    "keywords": "Samsung T7 Shield 2TB black",
+    "domain": "www.amazon.com",
+    "zip_code": "10001",
+    "page": 1
+  },
+  "proxy": {
+    "country": "US"
+  }
+}

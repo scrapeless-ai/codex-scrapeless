@@ -1,0 +1,174 @@
+{
+  "organic": [
+    {
+      "pos": 2,
+      "asin": "B09VLHR4JC",
+      "price": "$499.99",
+      "title": "SamsungT7 Shield Portable SSD 2TB, USB 3.2 Gen 2, Up to 1,050 MB/s",
+      "url": "https://www.amazon.com/dp/B09VLHR4JC"
+    },
+    {
+      "pos": 3,
+      "asin": "B0CHFS9K14",
+      "price": "$349.99",
+      "title": "SamsungT9 Portable SSD 2TB, USB 3.2 Gen 2x2 External SSD, Up to 2,000 MB/s",
+      "url": "https://www.amazon.com/dp/B0CHFS9K14"
+    },
+    {
+      "pos": 4,
+      "asin": "B0CHFSZX9W",
+      "price": "$719.99",
+      "title": "SamsungT9 Portable SSD 4TB, USB 3.2 Gen 2x2 External SSD, Up to 2,000 MB/s",
+      "url": "https://www.amazon.com/dp/B0CHFSZX9W"
+    },
+    {
+      "pos": 5,
+      "asin": "B09VLJ7VBM",
+      "price": "$513.80",
+      "title": "SamsungT7 Shield Portable SSD 2TB, USB 3.2 Gen 2, Up to 1,050 MB/s",
+      "url": "https://www.amazon.com/dp/B09VLJ7VBM"
+    },
+    {
+      "pos": 6,
+      "asin": "B0BHZQGN26",
+      "price": "$1070.00",
+      "title": "SamsungT7 Shield Portable SSD 4TB, USB 3.2 Gen 2, Up to 1,050 MB/s",
+      "url": "https://www.amazon.com/dp/B0BHZQGN26"
+    },
+    {
+      "pos": 7,
+      "asin": "B0874XWW23",
+      "price": "$389.99",
+      "title": "SamsungT7 Portable SSD 2TB Titan Gray, USB 3.2 Gen 2, Up to 1,050MB/s",
+      "url": "https://www.amazon.com/dp/B0874XWW23"
+    },
+    {
+      "pos": 8,
+      "asin": "B0H7VR59CK",
+      "price": "$319.99",
+      "title": "2TB Touchscreen Encrypted External SSD Hard Drive, Up to 2000MB/s",
+      "url": "https://www.amazon.com/dp/B0H7VR59CK"
+    },
+    {
+      "pos": 9,
+      "asin": "B0BR8T4RQ8",
+      "price": "$7.99",
+      "title": "ProCaseCarrying Case for Samsung T7 Shield External SSD with 2 Cable Ties, Hard EVA Shockproof Storage Travel Organizer for T7 Shield Portable Solid State Drive USB 3.2 1TB 2TB -Blue",
+      "url": "https://www.amazon.com/dp/B0BR8T4RQ8"
+    },
+    {
+      "pos": 10,
+      "asin": "B0874XN4D8",
+      "price": "$224.99",
+      "title": "SamsungT7 Portable SSD 1TB Titan Gray, USB 3.2 Gen 2, Up to 1,050MB/s",
+      "url": "https://www.amazon.com/dp/B0874XN4D8"
+    },
+    {
+      "pos": 11,
+      "asin": "B0CHFSWM2P",
+      "price": "$254.47",
+      "title": "SamsungT9 Portable SSD 1TB, USB 3.2 Gen 2x2 External SSD, Up to 2,000 MB/s",
+      "url": "https://www.amazon.com/dp/B0CHFSWM2P"
+    },
+    {
+      "pos": 12,
+      "asin": "B0CX9BV341",
+      "price": "$899.99",
+      "title": "SamsungT7 Portable SSD, 4TB External Solid State Drive, Speeds Up to 1,050MB/s, USB 3.2 Gen 2, Reliable Storage for Gaming, Students, Professionals, MU-PC4T0T/AM, Gray",
+      "url": "https://www.amazon.com/dp/B0CX9BV341"
+    },
+    {
+      "pos": 13,
+      "asin": "B0874YJP92",
+      "price": "$244.99",
+      "title": "SamsungT7 Portable SSD, 1TB External Solid State Drive, Speeds Up to 1,050MB/s, USB 3.2 Gen 2, Reliable Storage for Gaming, Students, Professionals, MU-PC1T0H/AM, Blue",
+      "url": "https://www.amazon.com/dp/B0874YJP92"
+    },
+    {
+      "pos": 14,
+      "asin": "B0CMDJXZ19",
+      "price": "$579.99",
+      "title": "SamsungT5 EVO Portable SSD 4TB, USB 3.2 Gen 1, Up to 460MB/s",
+      "url": "https://www.amazon.com/dp/B0CMDJXZ19"
+    },
+    {
+      "pos": 15,
+      "asin": "B0C5JNWF58",
+      "price": "$269.99",
+      "title": "SANDISK2TB Portable SSD, Up to 800MB/s Read Speeds, Black (Old Model)",
+      "url": "https://www.amazon.com/dp/B0C5JNWF58"
+    },
+    {
+      "pos": 18,
+      "asin": "B08GV4YYV7",
+      "price": "$374.99",
+      "title": "SANDISK2TB Extreme PRO Portable SSD,  Up to 2000MB/s Read Speeds-Old Model",
+      "url": "https://www.amazon.com/dp/B08GV4YYV7"
+    },
+    {
+      "pos": 19,
+      "asin": "B08QBL36GF",
+      "price": "$1159.95",
+      "title": "Samsung870 EVO 4TB 2.5 Inch SATA III Internal SSD (MZ-77E4T0B/AM) , Black",
+      "url": "https://www.amazon.com/dp/B08QBL36GF"
+    }
+  ],
+  "paid": [
+    {
+      "pos": 1,
+      "asin": "B0B1DCPGJ5",
+      "price": "$15.99",
+      "title": "co2CREA Hard Case for Samsung T7 Shield T9 Portable SSD, Black | Solid State Drive Compatibility, Mesh Pocket, Durable Hard Protective Case, Portable Storage",
+      "url": "https://www.amazon.com/dp/B0B1DCPGJ5"
+    },
+    {
+      "pos": 2,
+      "asin": "B0D6V5PVX6",
+      "price": "$16.79",
+      "title": "XANAD 3-in-1 Hard Case for Samsung T7 /T7 Shield/T7 Touch/T9/T5 SSD, Gray | Hard Drive Bags for Samsung 1TB/2TB /4TB/250GB/500GB External Portable SSD",
+      "url": "https://www.amazon.com/dp/B0D6V5PVX6"
+    },
+    {
+      "pos": 3,
+      "asin": "B088YMLCJ8",
+      "price": "$13.59",
+      "title": "XANAD 2-in-1 Hard Case for Samsung T7 /T7 Shield/T7 Touch/T9/T5 SSD, Grey | Hard Drive Bags for Samsung 1TB/2TB /4TB/250GB/500GB External Portable SSD",
+      "url": "https://www.amazon.com/dp/B088YMLCJ8"
+    },
+    {
+      "pos": 4,
+      "asin": "B0CTQKL9V7",
+      "price": "$13.59",
+      "title": "XANAD 2-in-1 Hard Case for Samsung T7 /T7 Shield/T7 Touch/T9/T5 SSD, Blue | Hard Drive Bags for Samsung 1TB/2TB /4TB/250GB/500GB External Portable SSD",
+      "url": "https://www.amazon.com/dp/B0CTQKL9V7"
+    },
+    {
+      "pos": 5,
+      "asin": "B0F1CV14MQ",
+      "price": "$13.59",
+      "title": "XANAD 2-in-1 Hard Case for Samsung T7 /T7 Shield/T7 Touch/T9/T5 SSD, Red | Hard Drive Bags for Samsung 1TB/2TB /4TB/250GB/500GB External Portable SSD",
+      "url": "https://www.amazon.com/dp/B0F1CV14MQ"
+    },
+    {
+      "pos": 6,
+      "asin": "B0D6TXD8FR",
+      "price": "$16.79",
+      "title": "XANAD 3-in-1 Hard Case for Samsung T7 /T7 Shield/T7 Touch/T9/T5 SSD, Black | Hard Drive Bags for Samsung 1TB/2TB /4TB/250GB/500GB External Portable SSD",
+      "url": "https://www.amazon.com/dp/B0D6TXD8FR"
+    },
+    {
+      "pos": 7,
+      "asin": "B0BXL6YT9S",
+      "price": "$13.59",
+      "title": "XANAD 2-in-1 Hard Case for Samsung T7 /T7 Shield/T7 Touch/T9/T5 SSD, Black | Hard Drive Bags for Samsung 1TB/2TB /4TB/250GB/500GB External Portable SSD",
+      "url": "https://www.amazon.com/dp/B0BXL6YT9S"
+    },
+    {
+      "pos": 8,
+      "asin": "B0F1CYB9MS",
+      "price": "$16.79",
+      "title": "XANAD 3-in-1 Hard Case for Samsung T7 /T7 Shield/T7 Touch/T9/T5 SSD, Red | Hard Drive Bags for Samsung 1TB/2TB /4TB/250GB/500GB External Portable SSD",
+      "url": "https://www.amazon.com/dp/B0F1CYB9MS"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "actor": "scraper.amazon",
+  "input": {
+    "type": "product",
+    "url": "https://www.amazon.com/dp/B09VLHR4JC"
+  }
+}
